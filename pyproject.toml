@@ -1,0 +1,18 @@
+[project]
+name = "asciiart"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "pillow",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
